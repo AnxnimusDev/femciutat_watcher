@@ -36,7 +36,13 @@ def _flag(name: str) -> bool:
 
 
 def entregar(asunto: str, html_body: str, texto: str) -> None:
-    if _flag("DRY_RUN") or not os.environ.get("SMTP_USER"):
+    faltan = [v for v in ("SMTP_USER", "SMTP_PASS", "MAIL_TO") if not os.environ.get(v)]
+    if not _flag("DRY_RUN") and faltan:
+        if _flag("GITHUB_ACTIONS"):
+            # En CI nunca degradar en silencio: sin credenciales, la ejecución debe salir en rojo
+            raise RuntimeError(f"Faltan secrets en GitHub: {', '.join(faltan)}")
+        print(f"Aviso: faltan {', '.join(faltan)}; se ejecuta en modo DRY_RUN.")
+    if _flag("DRY_RUN") or faltan:
         OUT.mkdir(exist_ok=True)
         (OUT / "report.html").write_text(html_body, encoding="utf-8")
         print(f"[DRY_RUN] {asunto}\n{texto}\n→ out/report.html")
