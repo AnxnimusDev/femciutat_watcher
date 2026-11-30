@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import html
+import re
 import os
 import smtplib
 import ssl
@@ -32,9 +33,20 @@ def _url(u: str | None) -> str | None:
     return quote(u, safe=":/?=&%") if u else None
 
 
+def _m2(p: dict) -> float:
+    """"66.41m2" -> 66.41 (0 si no se puede leer)."""
+    m = re.search(r"\d+(?:[.,]\d+)?", p.get("superficie") or "")
+    return float(m.group().replace(",", ".")) if m else 0.0
+
+
+def por_superficie(pisos: list[dict]) -> list[dict]:
+    """Orden descendente por superficie; a igual m², por número de Ordre."""
+    return sorted(pisos, key=lambda p: (-_m2(p), p["ordre"]))
+
+
 def _tabla(pisos: list[dict]) -> str:
     filas = []
-    for p in sorted(pisos, key=lambda x: x["ordre"]):
+    for p in por_superficie(pisos):
         plano = f'<a href="{_e(_url(p.get("plano_url")))}">PDF</a>' if p.get("plano_url") else "—"
         filas.append(
             f"<tr><td>{_e(p['ordre'])}</td><td>{_e(p['escala'])}</td><td>{_e(p['planta'])}</td>"
@@ -51,7 +63,7 @@ def _lista(pisos: list[dict]) -> str:
     return "<ul>" + "".join(
         f"<li><b>#{_e(p['ordre'])}</b> — Esc. {_e(p['escala'])} · {_e(p['planta'])} {_e(p['porta'])}"
         f" · {_e(p['dormitoris'])} dorm. · {_e(p['superficie'])}</li>"
-        for p in pisos
+        for p in por_superficie(pisos)
     ) + "</ul>"
 
 
@@ -126,10 +138,10 @@ def construir_texto(c: Cambios, pisos_hoy: list[dict]) -> str:
         if lst:
             lineas.append(titulo + ":")
             lineas += [f"  #{p['ordre']} Esc.{p['escala']} {p['planta']} {p['porta']} "
-                       f"{p['dormitoris']}d {p['superficie']}" for p in lst]
+                       f"{p['dormitoris']}d {p['superficie']}" for p in por_superficie(lst)]
     lineas.append(f"DISPONIBLES HOY ({len(disp)}):")
     lineas += [f"  #{p['ordre']} Esc.{p['escala']} {p['planta']} {p['porta']} "
-               f"{p['dormitoris']}d {p['superficie']}" for p in disp]
+               f"{p['dormitoris']}d {p['superficie']}" for p in por_superficie(disp)]
     return "\n".join(lineas)
 
 

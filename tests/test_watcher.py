@@ -81,3 +81,10 @@ def test_documento_nuevo():
     hoy = copy.deepcopy(ayer)
     hoy["documentos"].append({"titulo": "09. NOU DOC", "url": "https://x/nou.pdf"})
     assert comparar(ayer, hoy).docs_nuevos[0]["titulo"] == "09. NOU DOC"
+
+
+def test_orden_por_superficie_descendente():
+    from watcher.notifier import por_superficie
+    disp = [p for p in _snapshot()["pisos"] if p["estado"] == DISPONIBLE]
+    orden = [p["ordre"] for p in por_superficie(disp)]
+    assert orden[:3] == ["25", "28", "31"] and orden[-1] == "35"
