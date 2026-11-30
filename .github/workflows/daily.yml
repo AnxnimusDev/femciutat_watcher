@@ -1,0 +1,44 @@
+name: FemCiutat daily check
+
+on:
+  schedule:
+    - cron: "0 7 * * *"   # 08:00 Madrid en invierno, 09:00 en verano (cron va en UTC)
+  workflow_dispatch: {}    # botón "Run workflow" para lanzarlo a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: femciutat-watcher
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run watcher
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          ONLY_ON_CHANGES: ${{ vars.ONLY_ON_CHANGES }}
+        run: python main.py
+
+      - name: Commit snapshot
+        if: success()
+        run: |
+          git config user.name "femciutat-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/
+          git diff --cached --quiet || git commit -m "snapshot $(date -u +%F)"
+          git push
