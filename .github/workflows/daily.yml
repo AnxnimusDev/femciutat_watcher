@@ -2,7 +2,11 @@ name: FemCiutat daily check
 
 on:
   schedule:
-    - cron: "0 7 * * *"   # 08:00 Madrid en invierno, 09:00 en verano (cron va en UTC)
+    # Objetivo: 15:00 hora de Madrid. El cron de GitHub va en UTC y no sigue el cambio de hora,
+    # así que se programa a 13:00 y 14:00 UTC y el paso "gate" deja pasar solo la ejecución
+    # que cae a partir de las 15:00 en Madrid y aún no se ha hecho ese día.
+    - cron: "0 13 * * *"  # 15:00 Madrid en verano (CEST)
+    - cron: "0 14 * * *"  # 15:00 Madrid en invierno (CET)
   workflow_dispatch: {}    # botón "Run workflow" para lanzarlo a mano
 
 permissions:
@@ -19,14 +23,32 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Gate (15:00 Madrid, una vez al día)
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"; exit 0   # lanzado a mano: siempre se ejecuta
+          fi
+          HORA=$(TZ=Europe/Madrid date +%-H)
+          HOY=$(TZ=Europe/Madrid date +%F)
+          if [ "$HORA" -ge 15 ] && [ ! -f "state/history/$HOY.json" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Se omite: son las $HORA h en Madrid o ya hay informe de $HOY."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
         with:
           python-version: "3.12"
           cache: pip
 
       - run: pip install -r requirements.txt
+        if: steps.gate.outputs.run == 'true'
 
       - name: Run watcher
+        if: steps.gate.outputs.run == 'true'
         env:
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
@@ -35,7 +57,7 @@ jobs:
         run: python main.py
 
       - name: Commit snapshot
-        if: success()
+        if: success() && steps.gate.outputs.run == 'true'
         run: |
           git config user.name "femciutat-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
