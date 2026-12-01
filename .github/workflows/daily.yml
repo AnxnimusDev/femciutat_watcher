@@ -2,11 +2,17 @@ name: FemCiutat daily check
 
 on:
   schedule:
-    # Objetivo: 15:00 hora de Madrid. El cron de GitHub va en UTC y no sigue el cambio de hora,
-    # así que se programa a 13:00 y 14:00 UTC y el paso "gate" deja pasar solo la ejecución
-    # que cae a partir de las 15:00 en Madrid y aún no se ha hecho ese día.
-    - cron: "0 13 * * *"  # 15:00 Madrid en verano (CEST)
-    - cron: "0 14 * * *"  # 15:00 Madrid en invierno (CET)
+    # Objetivo: 15:00 hora de Madrid. El cron de GitHub va en UTC, no sigue el cambio de hora
+    # y a veces se salta ejecuciones (sobre todo a las :00). Por eso hay varios intentos en
+    # minutos poco concurridos; el paso "gate" deja pasar solo el primero que cae a partir de
+    # las 15:00 en Madrid sin informe del día. Los demás terminan en segundos sin hacer nada.
+    #   Invierno (CET):  15:07, 15:37, 16:07 Madrid  (los de 13:xx UTC caen a las 14:xx y se descartan)
+    #   Verano (CEST):   15:07, 15:37, 16:07, 16:37, 17:07 Madrid
+    - cron: "7 13 * * *"
+    - cron: "37 13 * * *"
+    - cron: "7 14 * * *"
+    - cron: "37 14 * * *"
+    - cron: "7 15 * * *"
   workflow_dispatch: {}    # botón "Run workflow" para lanzarlo a mano
 
 permissions:
