@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-02T10:43:57+01:00",
+  "fecha": "2026-12-02T20:30:26+01:00",
   "url": "https://femciutat.cat/promocions-actuals/prat-del-llobregt",
   "pisos": [
     {
@@ -185,9 +185,9 @@
       "porta": "2a",
       "dormitoris": "2",
       "superficie": "60.85m2",
-      "estado": "disponible",
-      "estado_raw": "No Adjudicat",
-      "plano_url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/ESC B - Planta 1 - PORTA 2.pdf"
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
     },
     {
       "ordre": "18",
@@ -295,9 +295,9 @@
       "porta": "3a",
       "dormitoris": "2",
       "superficie": "64.24m2",
-      "estado": "disponible",
-      "estado_raw": "No Adjudicat",
-      "plano_url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/ESC C - Planta 1 - PORTA 3.pdf"
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
     },
     {
       "ordre": "28",
@@ -317,9 +317,9 @@
       "porta": "2a",
       "dormitoris": "2",
       "superficie": "59.09m2",
-      "estado": "disponible",
-      "estado_raw": "No Adjudicat",
-      "plano_url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/ESC C - Planta 2 - PORTA 2.pdf"
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
     },
     {
       "ordre": "30",
@@ -438,9 +438,9 @@
       "porta": "3a",
       "dormitoris": "2",
       "superficie": "57.43m2",
-      "estado": "disponible",
-      "estado_raw": "No Adjudicat",
-      "plano_url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/ESC D - Planta 2 - PORTA 3.pdf"
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
     },
     {
       "ordre": "41",
@@ -529,7 +529,7 @@
     },
     {
       "titulo": "08. QUADRE D'ADJUDICACIÓ",
-      "url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/ADJUDICACIÓ EL PRAT 01_12_2026.pdf"
+      "url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/RESERVES 2 DE DESEMBRE EL PRAT.pdf"
     }
   ]
 }
