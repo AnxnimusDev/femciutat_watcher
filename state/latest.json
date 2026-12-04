@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-03T18:10:08+01:00",
+  "fecha": "2026-12-04T18:59:14+01:00",
   "url": "https://femciutat.cat/promocions-actuals/prat-del-llobregt",
   "pisos": [
     {
@@ -284,9 +284,9 @@
       "porta": "2a",
       "dormitoris": "2",
       "superficie": "59.09m2",
-      "estado": "disponible",
-      "estado_raw": "No Adjudicat",
-      "plano_url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/ESC C - Planta 1 - PORTA 2.pdf"
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
     },
     {
       "ordre": "27",
@@ -383,9 +383,9 @@
       "porta": "2a",
       "dormitoris": "2",
       "superficie": "57.21m2",
-      "estado": "disponible",
-      "estado_raw": "No Adjudicat",
-      "plano_url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/ESC D - Planta 1 - PORTA 2.pdf"
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
     },
     {
       "ordre": "36",
@@ -394,9 +394,9 @@
       "porta": "3a",
       "dormitoris": "2",
       "superficie": "57.43m2",
-      "estado": "disponible",
-      "estado_raw": "No Adjudicat",
-      "plano_url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/ESC D - Planta 1 - PORTA 3.pdf"
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
     },
     {
       "ordre": "37",
@@ -529,7 +529,7 @@
     },
     {
       "titulo": "08. QUADRE D'ADJUDICACIÓ",
-      "url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/RESERVES 2 DE DESEMBRE EL PRAT.pdf"
+      "url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/QUADRE ADJUDICACIÓ EL PRAT_EIXAMPLE SUD.pdf"
     }
   ]
 }
