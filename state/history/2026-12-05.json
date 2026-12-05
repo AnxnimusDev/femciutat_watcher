@@ -1,0 +1,535 @@
+{
+  "fecha": "2026-12-05T14:10:42+01:00",
+  "url": "https://femciutat.cat/promocions-actuals/prat-del-llobregt",
+  "pisos": [
+    {
+      "ordre": "01",
+      "escala": "A",
+      "planta": "PB",
+      "porta": "1a",
+      "dormitoris": "2",
+      "superficie": "65.49m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "02",
+      "escala": "A",
+      "planta": "PB",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "62.49m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "03",
+      "escala": "A",
+      "planta": "PB",
+      "porta": "3a",
+      "dormitoris": "3",
+      "superficie": "78.53m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "04",
+      "escala": "A",
+      "planta": "1r",
+      "porta": "1a",
+      "dormitoris": "3",
+      "superficie": "74.18m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "05",
+      "escala": "A",
+      "planta": "1r",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "60.85m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "06",
+      "escala": "A",
+      "planta": "1r",
+      "porta": "3a",
+      "dormitoris": "3",
+      "superficie": "75.26m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "07",
+      "escala": "A",
+      "planta": "2n",
+      "porta": "1a",
+      "dormitoris": "3",
+      "superficie": "74.18m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "08",
+      "escala": "A",
+      "planta": "2n",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "60.85m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "09",
+      "escala": "A",
+      "planta": "2n",
+      "porta": "3a",
+      "dormitoris": "3",
+      "superficie": "75.26m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "10",
+      "escala": "A",
+      "planta": "3r",
+      "porta": "1a",
+      "dormitoris": "3",
+      "superficie": "74.18m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "11",
+      "escala": "A",
+      "planta": "3r",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "60.85m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "12",
+      "escala": "A",
+      "planta": "3r",
+      "porta": "3a",
+      "dormitoris": "3",
+      "superficie": "75.26m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "13",
+      "escala": "B",
+      "planta": "PB",
+      "porta": "1a",
+      "dormitoris": "2",
+      "superficie": "66.41m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "14",
+      "escala": "B",
+      "planta": "PB",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "62.49m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "15",
+      "escala": "B",
+      "planta": "PB",
+      "porta": "3a",
+      "dormitoris": "3",
+      "superficie": "76.79m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "16",
+      "escala": "B",
+      "planta": "1r",
+      "porta": "1a",
+      "dormitoris": "3",
+      "superficie": "75m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "17",
+      "escala": "B",
+      "planta": "1a",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "60.85m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "18",
+      "escala": "B",
+      "planta": "1a",
+      "porta": "3a",
+      "dormitoris": "3",
+      "superficie": "72.81m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "19",
+      "escala": "B",
+      "planta": "2a",
+      "porta": "1a",
+      "dormitoris": "3",
+      "superficie": "75m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "20",
+      "escala": "B",
+      "planta": "2n",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "60.85m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "21",
+      "escala": "B",
+      "planta": "2n",
+      "porta": "3a",
+      "dormitoris": "3",
+      "superficie": "72.81m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "22",
+      "escala": "B",
+      "planta": "3r",
+      "porta": "1a",
+      "dormitoris": "3",
+      "superficie": "75m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "23",
+      "escala": "B",
+      "planta": "3r",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "60.85m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "24",
+      "escala": "B",
+      "planta": "3r",
+      "porta": "3a",
+      "dormitoris": "3",
+      "superficie": "72.81m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "25",
+      "escala": "C",
+      "planta": "1r",
+      "porta": "1a",
+      "dormitoris": "3",
+      "superficie": "81.03m2",
+      "estado": "disponible",
+      "estado_raw": "No Adjudicat",
+      "plano_url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/ESC C - Planta 1 - PORTA 1.pdf"
+    },
+    {
+      "ordre": "26",
+      "escala": "C",
+      "planta": "1r",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "59.09m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "27",
+      "escala": "C",
+      "planta": "1r",
+      "porta": "3a",
+      "dormitoris": "2",
+      "superficie": "64.24m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "28",
+      "escala": "C",
+      "planta": "2n",
+      "porta": "1a",
+      "dormitoris": "3",
+      "superficie": "81.03m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "29",
+      "escala": "C",
+      "planta": "2n",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "59.09m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "30",
+      "escala": "C",
+      "planta": "2n",
+      "porta": "3a",
+      "dormitoris": "2",
+      "superficie": "64.24m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "31",
+      "escala": "C",
+      "planta": "3r",
+      "porta": "1a",
+      "dormitoris": "3",
+      "superficie": "81.03m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "32",
+      "escala": "C",
+      "planta": "3r",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "59.09m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "33",
+      "escala": "C",
+      "planta": "3r",
+      "porta": "3a",
+      "dormitoris": "2",
+      "superficie": "64.24m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "34",
+      "escala": "D",
+      "planta": "1r",
+      "porta": "1a",
+      "dormitoris": "2",
+      "superficie": "57.34m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "35",
+      "escala": "D",
+      "planta": "1r",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "57.21m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "36",
+      "escala": "D",
+      "planta": "1r",
+      "porta": "3a",
+      "dormitoris": "2",
+      "superficie": "57.43m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "37",
+      "escala": "D",
+      "planta": "1r",
+      "porta": "4a",
+      "dormitoris": "2",
+      "superficie": "57.6m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "38",
+      "escala": "D",
+      "planta": "2n",
+      "porta": "1a",
+      "dormitoris": "2",
+      "superficie": "57.34m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "39",
+      "escala": "D",
+      "planta": "2n",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "57.21m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "40",
+      "escala": "D",
+      "planta": "2n",
+      "porta": "3a",
+      "dormitoris": "2",
+      "superficie": "57.43m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "41",
+      "escala": "D",
+      "planta": "2n",
+      "porta": "4a",
+      "dormitoris": "2",
+      "superficie": "57.6m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "42",
+      "escala": "D",
+      "planta": "3r",
+      "porta": "1a",
+      "dormitoris": "2",
+      "superficie": "57.34m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "43",
+      "escala": "D",
+      "planta": "3r",
+      "porta": "2a",
+      "dormitoris": "2",
+      "superficie": "57.21m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "44",
+      "escala": "D",
+      "planta": "3r",
+      "porta": "3a",
+      "dormitoris": "2",
+      "superficie": "57.43m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    },
+    {
+      "ordre": "45",
+      "escala": "D",
+      "planta": "3r",
+      "porta": "4a",
+      "dormitoris": "2",
+      "superficie": "57.6m2",
+      "estado": "adjudicado",
+      "estado_raw": "Adjudicat",
+      "plano_url": null
+    }
+  ],
+  "documentos": [
+    {
+      "titulo": "01. BASES SORTEIG A REALITZAR EL 30/09/2026",
+      "url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/07 BASES SORTEIG DEF 15jun26 V7.pdf"
+    },
+    {
+      "titulo": "02. LÍMITS D'INGRESSOS PER UNITAT FAMILIAR",
+      "url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/03 LÍMITS D'INGRESSOS PER UNITAT FAMILIAR.pdf"
+    },
+    {
+      "titulo": "03. PLÀNOLS GENERALS",
+      "url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/PLANTES GENERALS reserva.pdf"
+    },
+    {
+      "titulo": "04. PREUS I FORMA DE PAGAMENT DELS HABITATGES",
+      "url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/COST HAB PRAT 1.pdf"
+    },
+    {
+      "titulo": "05. MEMÒRIA ORIENTATIVA D'ACABATS",
+      "url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/04 MEMÒRIA ORIENT HAB PRAT reserva  cat.pdf"
+    },
+    {
+      "titulo": "06. RESUM DE DATES DE LA PROMOCIÓ",
+      "url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/08 RESUM DE DATES DE LA PROMOCIÓ.pdf"
+    },
+    {
+      "titulo": "07. LLISTA D’ORDRE DEFINITIU DEL RESULTAT DEL SORTEIG DEL 30/10/2026",
+      "url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/1.Llistat Definitiu Public Alfabètic-El Prat de Llobregat - Eixample Sud.pdf"
+    },
+    {
+      "titulo": "08. QUADRE D'ADJUDICACIÓ",
+      "url": "https://femciutat.cat/storage/uploads/prat-del-llobregt/QUADRE ADJUDICACIÓ EL PRAT_EIXAMPLE SUD.pdf"
+    }
+  ]
+}
